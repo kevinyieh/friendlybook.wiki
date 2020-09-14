@@ -12,16 +12,16 @@ Maskbook, a Facebook clone, is a social media application that connects users an
 * Users have personal dashboard that will have their newsfeed 
 * Users will have a personal profile
 
-## 4. Friending, Posting, and Commenting##
+## 4. Friending, Posting, and Commenting (DATE)##
 * Users can send friend request
 * Users can make posts
 * Users can comment on posts and other comments
 
-## 5. Likes and Searching ##
+## 5. Likes and Searching (DATE)##
 * Users can like posts and other comments
 * Users can search for people
 
-## 6. Messaging ##
+## 6. Messaging (DATE)##
 * Users can message one another
 
 ## 7. Production README (DATE) ##
