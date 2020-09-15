@@ -21,6 +21,9 @@
 | user_id | integer| not null, foreign key |
 | friend_id | integer | not null, foreign key |
 | pending | boolean | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
 * `user_id` references `users`
 * `friend_id` references `users`
 
@@ -30,6 +33,8 @@
 | id | integer | not null, primary key |
 | post | text | not null |
 | user_id | integer | not null, foreign_key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 * `user_id` references `users`
 
@@ -41,6 +46,8 @@
 | user_id | integer | not null, foreign_key |
 | post_id | integer | not null, foreign_key |
 | parent_comment_id | integer | foreign_key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 * `user_id` references `users`
 * `post_id` references `posts`
@@ -53,6 +60,8 @@
 | user_id | integer | not null, foreign_key |
 | likeable_id | integer | not null, foreign_key |
 | likeable_type | string | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 * `user_id` references `users`
 * `likeable_id ` references `posts` or `comments`
@@ -65,5 +74,8 @@
 | notifiable_id | integer | not null, foreign_key |
 | notifiable_type | string | not null |
 | read | boolean | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
 * `user_id` references `users`
 * `notifiable_id ` references `posts`, `comments` or `pending_friends`
