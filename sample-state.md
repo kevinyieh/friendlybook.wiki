@@ -87,9 +87,16 @@
                 likerIds: [323,414,562,748],
                 userId: 133
             }
-        }
-
-
+        },
+        ui: {
+            loading: true/false
+        },
+        errors: {
+            login: ["Incorrect username/password combination"],
+            postForm: ["Post cannot be blank"],
+            commentForm: ["Comment cannot be blank"]
+        },
+        session: { currentUserId: 1 }
     }
 }
 ```
