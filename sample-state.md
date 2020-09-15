@@ -70,7 +70,7 @@
         },
         comments: {
             5: {
-                id: 17,
+                id: 5,
                 comment: "I never trust the weather forecast nowadays",
                 likerIds: [77],
                 userId: 1
@@ -78,7 +78,7 @@
             17: {
                 id: 17,
                 comment: "Oh no! Not expired milk!",
-                likerIds: [77],
+                likerIds: [1],
                 userId: 14
             },
             30: {
