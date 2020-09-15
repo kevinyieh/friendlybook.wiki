@@ -53,12 +53,20 @@
                 commentIds: [5,30]
             },
             94: {
-                id: 25,
+                id: 94,
                 post: "Is anyone else feeling extra productive this week?",
                 userId: 77,
                 likerIds: [1,4,163,325],
                 commentIds: [7,14]
             },
+            346: {
+                id: 346,
+                post: "Can't wait for the new iPhone!",
+                userId: 77,
+                likerIds: [23,124,432,555,574,601,673],
+                commentIds: [43,53,122,543,652]
+            }
+
         },
         comments: {
             5: {
