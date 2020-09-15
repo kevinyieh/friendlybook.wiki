@@ -64,6 +64,6 @@
 | user_id | integer | not null, foreign_key |
 | notifiable_id | integer | not null, foreign_key |
 | notifiable_type | string | not null |
-
+| read | boolean | not null |
 * `user_id` references `users`
 * `notifiable_id ` references `posts`, `comments` or `pending_friends`
