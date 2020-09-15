@@ -20,19 +20,9 @@
 | id | integer | not null, primary key |
 | user_id | integer| not null, foreign key |
 | friend_id | integer | not null, foreign key |
-
+| pending | boolean | not null |
 * `user_id` references `users`
 * `friend_id` references `users`
-
-## `pending_friends` ##
-| column_name | data_type | details |
-|---|---|---|
-| id | integer | not null, primary key |
-| user_id | integer| not null, foreign key |
-| pending_friend_id | integer | not null, foreign key |
-
-* `user_id` references `users`
-* `pending_friend_id ` references `users`
 
 ## `posts` ##
 | column_name | data_type | details |
