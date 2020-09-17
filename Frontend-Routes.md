@@ -2,7 +2,8 @@
     - `App`
         - `NavBar`
         - `main component goes here`
-The following routes, defined in `App`, will render components under `NavBar`.
+
+The following routes, defined in `App`, will render components under `NavBar` (except for `Login`)
 
 * `/`
     - `Login`
@@ -13,6 +14,7 @@ The following routes, defined in `App`, will render components under `NavBar`.
             - `NewsfeedItem`
         - `Communication`
     - `Signup`
+
 The root will either be the login page/ signup modal or the main content.
 
 * `/users/:userid`
@@ -25,10 +27,12 @@ The root will either be the login page/ signup modal or the main content.
     - `PostForm`
     - `Wall`
         - `WallItem`
+
 When the user is on their own page, they will have additional features (delete/edit posts). Photos are bonus.
 
 * `/:userid/posts/:postid`
     - `Post`
+
 When the user is on their own post, they will have additional features (delete/edit posts)
 
 ## BONUS 
