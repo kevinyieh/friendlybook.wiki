@@ -11,7 +11,7 @@ The following routes, defined in `App`, will render components under `NavBar` (e
         - `SideNav`
         - `PostForm`
         - `Newsfeed`
-            - `NewsfeedItem`
+            - `Post`
         - `Communication`
     - `Signup`
 
@@ -26,7 +26,7 @@ The root will either be the login page/ signup modal or the main content.
         - `Friends`
     - `PostForm`
     - `Wall`
-        - `WallItem`
+        - `Post`
 
 When the user is on their own page, they will have additional features (delete/edit posts). Photos are bonus.
 
