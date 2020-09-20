@@ -33,10 +33,12 @@
 | id | integer | not null, primary key |
 | post | text | not null |
 | user_id | integer | not null, foreign_key |
+| wall_id | integer | not null, foreign_key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
 * `user_id` references `users`
+* `wall_id` references `users`
 
 ## `comments` ##
 | column_name | data_type | details |
